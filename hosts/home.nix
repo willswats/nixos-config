@@ -85,6 +85,7 @@
       tenacity
       mediasynclite
       chatterino2
+      drawy
       ## CLI
       wl-clipboard
       swaybg
