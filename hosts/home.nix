@@ -86,6 +86,7 @@
       mediasynclite
       chatterino2
       drawy
+      proton-authenticator
       ## CLI
       wl-clipboard
       swaybg
