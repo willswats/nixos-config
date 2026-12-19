@@ -1,25 +1,27 @@
 # Jotta
 
-Login:
+Generate a [personal login token](https://www.jottacloud.com/web/secure) and login:
 
 ```bash
 jotta-cli login
 ```
 
-(laptop) exclude folders (`Games`, `Entertainment`, `Edits` and `Dots/Games`):
-
-```bash
-jotta-cli sync selective add
-```
-
 (desktop) Sync:
 
 ```bash
-jotta-cli sync --root /run/media/will/2TB/Dropbox
+jotta-cli sync setup --root /run/media/will/2TB/Dropbox
 ```
 
 (laptop) Sync:
 
+On setup exclude folders `Games`, `Entertainment`, `Edits` and `DotsGames`.
+
 ```bash
-jotta-cli sync --root /home/will/Dropbox
+jotta-cli sync setup --root /home/will/Dropbox
+```
+
+Then:
+
+```bash
+jotta-cli sync start
 ```
