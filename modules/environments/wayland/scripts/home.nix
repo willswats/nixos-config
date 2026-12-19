@@ -15,14 +15,14 @@
 
       ensureDirsExist = pkgs.writeShellScript "ensureDirsExist.sh" ''
         mkdir -p ${directoriesToCreate}
-        ln -sf ${drive}/Dots/Apps/FreeTube ~/.config/
-        ln -sf ${drive}/Dots/Apps/YouTube\ Music ~/.config/
+        ln -sf ${drive}/DotsApps/FreeTube ~/.config/
+        ln -sf ${drive}/DotsApps/YouTube\ Music ~/.config/
 
         host=$(${hostname})
         if [ "$host" = "${desktopHostName}" ]; then          
-          ln -sf ${drive}/Dots/Games/PCSX2/ ~/.config/
-          ln -sf ${drive}/Dots/Games/rpcs3/ ~/.config/
-          ln -sf ${drive}/Dots/Games/yuzu/ ~/.local/share/
+          ln -sf ${drive}/DotsGames/PCSX2/ ~/.config/
+          ln -sf ${drive}/DotsGames/rpcs3/ ~/.config/
+          ln -sf ${drive}/DotsGames/yuzu/ ~/.local/share/
         fi
       '';
     in
